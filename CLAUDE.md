@@ -30,7 +30,7 @@ pnpm xo        # linter (ESLint-based via XO)
 
 ## Code patterns
 
-- **Node version**: 24 (see `.node-version`)
+- **Node version**: 26 (see `.node-version`)
 - **Package runner**: use `pnpx` instead of `npx`
 - **Module format**: ESM (`"type": "module"`)
 
